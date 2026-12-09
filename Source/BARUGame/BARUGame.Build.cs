@@ -9,6 +9,8 @@ public class BARUGame : ModuleRules
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 	
+		PrivatePCHHeaderFile = "BARUGame.h";
+		
 		PublicIncludePaths.AddRange(new string[] {
 			ModuleDirectory
 		});
@@ -19,24 +21,33 @@ public class BARUGame : ModuleRules
 			"Engine",
 			"InputCore",
 			"EnhancedInput",
+			"CommonUI",
 			"GameplayAbilities",
+			"GameplayMessageRuntime",
 			"GameplayTags",
 			"GameplayTasks",
-			"ModelViewViewModel",
-			"UMG"
+			"NetCore",
+			"CoreOnline",
+			"HTTP",
+			"Json",
+			"JsonUtilities",
+			"OnlineSubsystem",
+			"OnlineSubsystemUtils",
+			"OnlineSubsystemSteam",
+			"SteamSockets",
+			"Steamworks",
+			"AIModule",
+			"Niagara",
+			"NavigationSystem",
+			"AnimGraphRuntime",
+			"Voice"
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] {
+			"CommonInput",
 			"Slate",
-			"SlateCore"
+			"SlateCore",
+			"UMG"
 		});
-
-		// Uncomment if you are using Slate UI
-		// PrivateDependencyModuleNames.AddRange(new string[] { "Slate", "SlateCore" });
-		
-		// Uncomment if you are using online features
-		// PrivateDependencyModuleNames.Add("OnlineSubsystem");
-
-		// To include OnlineSubsystemSteam, add it to the plugins section in your uproject file with the Enabled attribute set to true
 	}
 }
